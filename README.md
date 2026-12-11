@@ -1,6 +1,7 @@
 # DIY Dive Computer Simulator & Multi-Stage Dive Planner (ZH-L16C)
 
 An open-source Python dive computer simulator and multi-stage dive planner built as the algorithmic foundation for a **DIY dive computer**. Because open-source dive computer firmware and verifiable decompression implementations are scarce—and combining gas-loading physics, mathematics, and physiology from scratch can be intimidating—this project provides a transparent, self-contained **Bühlmann ZH-L16C** engine paired with an interactive desktop GUI to test, visualize, and validate dive profiles before deploying to hardware.
+![UI_overview](image/UI_overview.png)
 
 ## Why This Project Exists
 
@@ -36,6 +37,7 @@ Configure and edit dive profiles on the fly with full control over diving parame
 - **Live Depth & Ceiling Profile**: Plots diver depth (`m`) against the calculated decompression ceiling (`m`) over elapsed runtime, with red `X` markers and an on-chart warning badge whenever a violation occurs.
 
 ### 3. Live Dive Computer HUD & Violation Warnings
+![ui_violation_live](image/ui_violation_live.png)
 The HUD displays real-time `DEPTH`, `GF-NDL`, `CEILING`, `TARGET STOP`, `STOP TIMER`, `ACTIVE GF`, `P_AMB`, `TEMP`, and `DECO / SAFETY STATUS`. Both the live simulation UI and the output diagram actively detect and warn on three critical errors:
 - **Ascent Too Fast**: Ascending faster than `10.0 m/min`.
 - **Ceiling Breach**: Shooting shallower than the calculated Bühlmann decompression ceiling.
@@ -44,6 +46,8 @@ The HUD displays real-time `DEPTH`, `GF-NDL`, `CEILING`, `TARGET STOP`, `STOP TI
 During a violation, the HUD border, offending metric cards, and status banner highlight in **red** (and remain flagged in **amber** for the remainder of the dive once past violations are recorded).
 
 ### 4. Buddy Dive Plan & Output Diagram Export (`📋 Buddy Plan`)
+![buddy_plan_modal](image/buddy_plan_modal.png)
+![buddy_dive_plan_warning](image/buddy_dive_plan_warning.png)
 - Simulates the full multi-stage plan from surface to surface and opens a summary modal with a **depth/ceiling profile diagram** and **step-by-step runtime schedule**.
 - Automatically highlights unsafe plans with a **red violation warning banner**, **shaded ceiling-breach zones**, **red `X` markers**, and per-segment violation flags.
 - Export the plan via **Copy Text Plan** or **Save Diagram + Schedule** (`.png` + `_schedule.txt`).
