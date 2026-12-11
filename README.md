@@ -53,7 +53,7 @@ During a violation, the HUD border, offending metric cards, and status banner hi
 ### Requirements
 - **Python 3.8+** (tested on Python 3.10)
 - **Tkinter** (included with standard Python installers on Windows and macOS; on Debian/Ubuntu Linux, install via `sudo apt-get install python3-tk`)
-- **Matplotlib** (`TkAgg` backend)
+- **Matplotlib** (`TkAgg` backend), developed and tested using 3.10.8
 
 ### Installation & Launch (VS Code / Terminal)
 
