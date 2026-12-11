@@ -62,17 +62,23 @@ During a violation, the HUD border, offending metric cards, and status banner hi
    pip install matplotlib
    ```
 2. Open the project folder in **VS Code** (or your preferred IDE) and select the Python interpreter where `matplotlib` is installed.
-3. Run the simulator:
-   ```bash
-   python dive_planner_output.py
-   ```
+3. Run the simulator (choose the version you want):
+
+   * **With full GUI & output diagram violation warnings:**
+     ```bash
+     python dive_planner_output_warning.py
+     ```
+   * **Standard version (without the violation warning reminder):**
+     ```bash
+     python dive_planner_output.py
+     ```
 
 ## Using the Deco Module in Your Own DIY Project
 
 The `FullyCorrectBuhlmann` class has no GUI dependencies and can be copied directly into sensor-driven scripts or embedded Python ports:
 
 ```python
-from dive_planner_output import FullyCorrectBuhlmann
+from buhlmann import FullyCorrectBuhlmann
 
 deco = FullyCorrectBuhlmann(gf_low=0.30, gf_high=0.70)
 
