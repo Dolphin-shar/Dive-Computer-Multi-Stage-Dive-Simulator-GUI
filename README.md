@@ -1,6 +1,7 @@
 # DIY Dive Computer Simulator & Multi-Stage Dive Planner (ZH-L16C)
 
-An open-source Python dive computer simulator and multi-stage dive planner built as the algorithmic foundation for a **DIY dive computer**. Because open-source dive computer firmware and verifiable decompression implementations are scarce—and combining gas-loading physics, mathematics, and physiology from scratch can be intimidating—this project provides a transparent, self-contained **Bühlmann ZH-L16C** engine paired with an interactive desktop GUI to test, visualize, and validate dive profiles before deploying to hardware.
+An open-source Python dive computer simulator and multi-stage dive planner built as the algorithmic foundation for a **DIY dive computer**. Because open-source dive computer firmware and verifiable decompression implementations are scarce—and combining gas-loading physics, mathematics, and physiology from scratch can be intimidating—this project provides a transparent, self-contained **Bühlmann ZH-L16C** engine paired with an interactive desktop GUI to test, visualize, and validate dive profiles before deploying to hardware.<br>
+Current install free, webUI version can be found [here](https://dolphin-shar.github.io/Dive-Computer-Multi-Stage-Dive-Simulator-GUI/), note the web version is still under development, only the released version is cross-checked and verified with diving physics equations. 
 ![UI_overview](image/UI_overview.png)
 
 ## Why This Project Exists
