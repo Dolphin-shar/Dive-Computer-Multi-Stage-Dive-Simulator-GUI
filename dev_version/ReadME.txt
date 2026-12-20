@@ -1,0 +1,1 @@
+this folder contains all of the updated version that are still under development and manual cross-check is NOT COMPLETED. The main goal here is to provide a space for storing all of the updated versions and the necessary files leading to the dive computer hardware project
